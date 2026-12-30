@@ -26,7 +26,4 @@ FinSight AI is an AI-powered financial intelligence assistant built using RAG (R
 - Chat History
 
 ## Project Status
-🚧 Currently under development.
-
-## Developer
-FinSight AI Project
+Currently under development.
